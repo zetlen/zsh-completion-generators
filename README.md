@@ -50,8 +50,8 @@ This is a very simple ZSH plugin which has a table of tool names and the command
 | `mise` | `mise completion zsh` |
 | `nerdctl` | `nerdctl completion zsh` |
 | `omp` | `omp completions zsh` |
-| `opencode` | `opencode completion zsh` |
 | `op` | `op completion zsh` |
+| `opencode` | `opencode completion zsh` |
 | `orbctl` | `orbctl completion zsh` |
 | `pdm` | `pdm completion zsh` |
 | `pixi` | `pixi completion --shell zsh` |
