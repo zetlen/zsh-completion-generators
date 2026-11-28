@@ -37,6 +37,7 @@ kubectl,kubectl completion zsh
 minikube,minikube completion zsh
 mise,mise completion zsh
 nerdctl,nerdctl completion zsh
+omp,omp completions zsh
 op,op completion zsh
 opencode,opencode completion zsh
 orbctl,orbctl completion zsh

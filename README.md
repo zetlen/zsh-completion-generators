@@ -1,7 +1,7 @@
 # zsh-completion-generators
 
 <!-- inject-badge start -->
-![60 tools supported](https://img.shields.io/badge/tools%20supported-60-blue)
+![61 tools supported](https://img.shields.io/badge/tools%20supported-61-blue)
 <!-- inject-badge end -->
 
 Problem: You have a new CLI tool `foo`, and it has a subcommand like `foo generate-completions --shell=zsh`. But you don't know where to put its output--or you _think_ you know, but it doesn't seem to work.
@@ -49,6 +49,7 @@ This is a very simple ZSH plugin which has a table of tool names and the command
 | `minikube` | `minikube completion zsh` |
 | `mise` | `mise completion zsh` |
 | `nerdctl` | `nerdctl completion zsh` |
+| `omp` | `omp completions zsh` |
 | `op` | `op completion zsh` |
 | `opencode` | `opencode completion zsh` |
 | `orbctl` | `orbctl completion zsh` |
